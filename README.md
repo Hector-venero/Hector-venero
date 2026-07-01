@@ -89,6 +89,6 @@
 
 ## 🤝 Contact
 
-📩 Email: **hector.venero@example.com**  
+📩 Email: **hectorvenero29hv@gmail.com**  
 🔗 LinkedIn: https://www.linkedin.com/in/hector-venero-8493a1154/  
 🌐 Website: https://hectorvenero.com.ar/  
